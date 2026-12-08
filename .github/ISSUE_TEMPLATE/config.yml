@@ -1,0 +1,8 @@
+# テンプレートを使わない空の Issue の作成を許可するか
+blank_issues_enabled: false
+
+# Issue 作成画面に表示する外部リンク（不要なら contact_links ごと削除してください）
+contact_links:
+  - name: 💬 質問・相談
+    url: https://github.com/OWNER/REPO/discussions
+    about: 使い方の質問や相談は Discussions へお願いします。
